@@ -20,13 +20,13 @@
     </parent>
     <artifactId>powsybl-distribution</artifactId>
     <packaging>pom</packaging>
-    <version>2026.3.0-SNAPSHOT</version>
+    <version>2026.3.0</version>
 
     <properties>
         <java.version>21</java.version>
-        <powsybl-dependencies.version>2026.2.0</powsybl-dependencies.version>
-        <powsybl-core.version>7.4.2</powsybl-core.version> <!--pom import does not reach the build/plugins part-->
-        <slf4j.version>2.0.18</slf4j.version>
+        <powsybl-dependencies.version>2026.3.0</powsybl-dependencies.version>
+        <powsybl-core.version>7.5.1</powsybl-core.version> <!--pom import does not reach the build/plugins part-->
+        <slf4j.version>2.0.20</slf4j.version>
     </properties>
 
     <dependencyManagement>
@@ -174,6 +174,12 @@
         <dependency>
             <groupId>com.powsybl</groupId>
             <artifactId>powsybl-open-loadflow</artifactId>
+            <scope>runtime</scope>
+        </dependency>
+
+	<dependency>
+            <groupId>com.powsybl</groupId>
+            <artifactId>powsybl-open-reduction</artifactId>
             <scope>runtime</scope>
         </dependency>
 
